@@ -1,0 +1,12 @@
+# Generierte Exporte
+export/*
+!export/.gitkeep
+
+# Betriebssystem und Editoren
+.DS_Store
+Thumbs.db
+*.swp
+~$*
+
+# Node-Abhaengigkeiten
+node_modules/
