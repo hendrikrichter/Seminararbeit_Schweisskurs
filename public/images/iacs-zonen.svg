@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 552" width="490" height="552">
+  <rect width="490" height="552" fill="#EEF3F8"/>
+
+  <rect x="36" y="36" width="418" height="480" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="72" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0F3D5E">
+    Reparaturzonen am Propellerblatt
+  </text>
+
+  <!-- Propeller blade silhouette divided into C (tip), B (mid), A (root) -->
+  <!-- Hub base -->
+  <rect x="92" y="438" width="110" height="44" rx="8" fill="#475569"/>
+  <text x="147" y="465" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">
+    Propellernabe
+  </text>
+
+  <!-- Zone C: Tip -->
+  <path d="M 86,210 C 82,140 112,96 150,96 C 188,96 212,142 206,210 Z" fill="#CCFBF1" stroke="#0F766E" stroke-width="2.5"/>
+  <text x="147" y="164" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#0F766E">
+    C
+  </text>
+
+  <!-- Zone B: Middle -->
+  <path d="M 86,210 L 206,210 C 202,256 196,296 192,334 L 98,334 C 94,296 89,256 86,210 Z" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5"/>
+  <text x="147" y="280" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#B45309">
+    B
+  </text>
+
+  <!-- Zone A: Root -->
+  <path d="M 98,334 L 192,334 C 190,378 192,412 194,438 L 100,438 C 102,412 100,378 98,334 Z" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2.5"/>
+  <text x="147" y="394" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#B91C1C">
+    A
+  </text>
+
+  <!-- Right legend boxes -->
+  <!-- Box C -->
+  <line x1="204" y1="156" x2="236" y2="156" stroke="#0F766E" stroke-width="2"/>
+  <rect x="236" y="108" width="198" height="96" rx="10" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="252" y="134" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#0F766E">
+    Zone C · Blattspitze
+  </text>
+  <text x="252" y="158" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="12" fill="#0F172A">
+    Geringere Grundlast
+  </text>
+  <text x="252" y="178" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="12" fill="#0F172A">
+    Standard-Reparaturzone
+  </text>
+
+  <!-- Box B -->
+  <line x1="196" y1="274" x2="236" y2="274" stroke="#B45309" stroke-width="2"/>
+  <rect x="236" y="226" width="198" height="96" rx="10" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+  <text x="252" y="252" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#B45309">
+    Zone B · Mittelzone
+  </text>
+  <text x="252" y="276" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="12" fill="#0F172A">
+    Mittlere Belastung
+  </text>
+  <text x="252" y="296" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="12" fill="#0F172A">
+    Verfahrensprüfung nötig
+  </text>
+
+  <!-- Box A -->
+  <line x1="192" y1="392" x2="236" y2="392" stroke="#B91C1C" stroke-width="2"/>
+  <rect x="236" y="344" width="198" height="96" rx="10" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <text x="252" y="370" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#B91C1C">
+    Zone A · Blattwurzel
+  </text>
+  <text x="252" y="394" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#7F1D1D">
+    Ohne Sondergenehmigung
+  </text>
+  <text x="252" y="414" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="12" fill="#7F1D1D">
+    gesperrt + Glühen nötig
+  </text>
+</svg>

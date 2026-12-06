@@ -1,6 +1,7 @@
 # Generierte Exporte
 export/*
 !export/.gitkeep
+!export/Praesentation_Schweisskurs_V2.pdf
 
 # Betriebssystem und Editoren
 .DS_Store
@@ -8,5 +9,7 @@ Thumbs.db
 *.swp
 ~$*
 
-# Node-Abhaengigkeiten
+# Node-Abhaengigkeiten und Slidev-Build
 node_modules/
+dist/
+.slidev/

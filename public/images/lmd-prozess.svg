@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 552" width="490" height="552">
+  <rect width="490" height="552" fill="#EEF3F8"/>
+
+  <!-- Top panel: Coaxial Laser Cladding schematic -->
+  <rect x="36" y="36" width="418" height="292" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="56" y="68" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0F3D5E">
+    Prinzip: Koaxiales Laserauftragschweißen
+  </text>
+
+  <!-- Nozzle -->
+  <polygon points="188,88 302,88 274,158 216,158" fill="#334155"/>
+  <polygon points="222,88 268,88 256,158 234,158" fill="#1E293B"/>
+  <text x="314" y="114" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#334155">
+    Koaxialdüse
+  </text>
+  <text x="314" y="132" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="11.5" fill="#64748B">
+    Pulver + Schutzgas
+  </text>
+
+  <!-- Laser beam & powder cones -->
+  <polygon points="237,158 253,158 250,224 240,224" fill="#DC2626" fill-opacity="0.75"/>
+  <line x1="216" y1="158" x2="241" y2="222" stroke="#D97706" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="274" y1="158" x2="249" y2="222" stroke="#D97706" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="68" y="188" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#DC2626">
+    Fokussierter Laser
+  </text>
+
+  <!-- Clad layer & Substrate -->
+  <rect x="56" y="226" width="378" height="82" rx="6" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5"/>
+  <!-- Previous clad bead + melt pool -->
+  <path d="M 68,226 C 78,200 226,200 245,212 L 245,226 Z" fill="#F59E0B" fill-opacity="0.85" stroke="#B45309" stroke-width="1.5"/>
+  <!-- Active melt pool -->
+  <ellipse cx="245" cy="226" rx="28" ry="12" fill="#EF4444" stroke="#B91C1C" stroke-width="1.5"/>
+  <!-- Narrow HAZ -->
+  <path d="M 70,228 Q 160,236 276,238 L 276,246 Q 160,244 70,236 Z" fill="#0F3D5E" fill-opacity="0.25"/>
+
+  <text x="90" y="216" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#78350F">
+    Auftragsschicht
+  </text>
+  <text x="292" y="220" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#B91C1C">
+    Schmelzbad
+  </text>
+  <text x="284" y="250" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#0F3D5E">
+    Wärmeeinflusszone
+  </text>
+  <text x="284" y="264" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#0F3D5E">
+    (~100 µm)
+  </text>
+  <text x="72" y="286" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#334155">
+    Propeller-Grundwerkstoff (Bronze)
+  </text>
+
+  <!-- Bottom panel: 3-step MMG / SLV procedure -->
+  <rect x="36" y="348" width="418" height="168" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="56" y="380" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0F3D5E">
+    Praxis-Reparatur von Poren in 3 Schritten
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="56" y="402" width="110" height="72" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="111" y="428" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0F3D5E">
+    1. Öffnen
+  </text>
+  <text x="111" y="448" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="11.5" fill="#475569">
+    Pore defokussiert
+  </text>
+  <text x="111" y="463" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="11.5" fill="#475569">
+    freilegen
+  </text>
+
+  <polygon points="172,438 184,438 184,433 194,441 184,449 184,444 172,444" fill="#B45309"/>
+
+  <!-- Step 2 -->
+  <rect x="198" y="402" width="110" height="72" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="253" y="428" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0F3D5E">
+    2. Glätten
+  </text>
+  <text x="253" y="448" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="11.5" fill="#475569">
+    Ohne Zusatz
+  </text>
+  <text x="253" y="463" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="11.5" fill="#475569">
+    ausgasen
+  </text>
+
+  <polygon points="314,438 326,438 326,433 336,441 326,449 326,444 314,444" fill="#B45309"/>
+
+  <!-- Step 3 -->
+  <rect x="340" y="402" width="100" height="72" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="390" y="428" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#92400E">
+    3. Füllen
+  </text>
+  <text x="390" y="448" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="11.5" fill="#78350F">
+    Mit Zusatz
+  </text>
+  <text x="390" y="463" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="11.5" fill="#78350F">
+    porenfrei
+  </text>
+
+  <text x="56" y="498" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="11.5" fill="#475569">
+    Verhindert Gaseinschlüsse gegenüber direktem Überschweißen
+  </text>
+</svg>
