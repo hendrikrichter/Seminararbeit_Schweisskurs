@@ -17,7 +17,7 @@ layout: cover
 
 <div class="cover-kicker">Schweißtechnik · IAM-WK · KIT Karlsruhe</div>
 
-# Laserauftragschweißen verlängert die Lebensdauer geschädigter Schiffspropeller
+# Wie Laserauftragschweißen die Lebensdauer geschädigter Schiffspropeller verlängert
 
 <div class="cover-divider"></div>
 
