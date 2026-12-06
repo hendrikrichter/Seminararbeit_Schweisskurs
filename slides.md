@@ -28,9 +28,8 @@ Kavitationsbeständige Instandsetzung von Nickel-Aluminium-Bronze
 <div class="cover-lecturer">Dozent: Dr. Majid Farajian</div>
 
 <!--
-[Zeit: 0:00 - 0:30]
-Einstieg: Ein moderner Großcontainerschiff-Propeller aus Nickel-Aluminium-Bronze (NAB) wiegt bis zu 160 Tonnen und kostet ein Vermögen in Energie und Material.
-Leitfrage für die nächsten 12 Minuten: Wie lassen sich kavitationsgeschädigte Schiffspropeller statt eines kompletten Neugusses präzise, korrosionsbeständig und nachhaltig durch Laserauftragschweißen instand setzen?
+- Großcontainerschiff-Propeller aus Nickel-Aluminium-Bronze (NAB): bis 160 t Gewicht, hoher Energie- und Materialeinsatz
+- Leitfrage: Kavitationsgeschädigte Schiffspropeller statt Neuguss präzise, korrosionsbeständig und nachhaltig per Laserauftragschweißen reparieren
 -->
 
 ---
@@ -40,22 +39,18 @@ image: /images/kavitation-synergie.svg
 
 # Kavitation und Meerwasserkorrosion zerstören Propellerblätter überadditiv
 
-<v-clicks>
-
-- <span v-mark="{ color: '#D97706', type: 'underline', padding: 1, strokeWidth: 2, at: 1 }">**56 % Synergieanteil**</span> am Abtrag von Gussbronze
+- <span class="key-underline">**56 % Synergieanteil**</span> am Abtrag von Gussbronze
 - Korrosion greift gezielt **Phasengrenzen** im Gefüge an
 - Kollabierende Dampfblasen öffnen **5–10 µm** Mikrorisse
 - **Folge:** Lochfraß, Rauheit und Kantenabtrag
 
-</v-clicks>
-
 <div class="slide-source">Quelle: Basumatary &amp; Wood (2017), Wear</div>
 
 <!--
-[Zeit: 0:30 - 1:50]
-Warum gehen Propellerblätter im Betrieb kaputt? Auf der Saugseite fällt der Wasserdruck lokal unter den Dampfdruck. Es bilden sich Dampfblasen, die in Zonen höheren Drucks schlagartig kollabieren und schnelle Flüssigkeits-Mikrojets auf die Oberfläche schießen.
-Entscheidend ist die Kombination mit Meerwasser: Laboruntersuchungen (Basumatary & Wood 2017) belegen, dass bei Guss-NAB 56 % des Gesamtmassenverlusts auf die überadditive Synergie aus Kavitation und Korrosion entfallen (52 % bei WAAM-NAB).
-Mikrogalvanische Elemente greifen die α/κ-Phasengrenzen an. Unter den zyklischen Druckstößen entstehen 5 bis 10 µm lange Mikrorisse, die entlang der Korngrenzen wachsen und ganze Gefügepartikel herausbrechen.
+- Saugseite des Blatts: lokaler Druckabfall unter Dampfdruck, Bildung und Kollaps von Dampfblasen
+- Blasenimplosion: schnelle Flüssigkeits-Mikrojets treffen die Oberfläche zyklisch
+- Synergie mit Meerwasser (Basumatary & Wood 2017): 56 % des Massenverlusts bei Guss-NAB (52 % bei WAAM-NAB)
+- Mikrogalvanischer Angriff an α/κ-Phasengrenzen, 5–10 µm Mikrorisse wachsen entlang Korngrenzen, Ausbruch ganzer Partikel
 -->
 
 ---
@@ -67,15 +62,15 @@ layout: fact
 # Lokale Instandsetzung schlägt den Neuguss ökologisch und wirtschaftlich
 
 <div class="kpi-grid">
-  <div v-click="1" class="kpi-card">
+  <div class="kpi-card">
     <div class="kpi-value">Bis 160 t</div>
     <div class="kpi-label">Gewicht großer Bronze-Propeller bei über 11 m Durchmesser</div>
   </div>
-  <div v-click="2" class="kpi-card">
+  <div class="kpi-card">
     <div class="kpi-value">≤ 62 % Emissionen</div>
     <div class="kpi-label">Selbst zwei Laser-Reparaturen sparen deutlich CO₂ vs. Neuguss</div>
   </div>
-  <div v-click="3" class="kpi-card">
+  <div class="kpi-card">
     <div class="kpi-value">2–8 %</div>
     <div class="kpi-label">Mehr Kraftstoffverbrauch durch raue, geschädigte Blätter</div>
   </div>
@@ -84,10 +79,10 @@ layout: fact
 <div class="slide-source">Quellen: MMG Mecklenburger Metallguß, SINTEF-Ökobilanz (LCA)</div>
 
 <!--
-[Zeit: 1:50 - 3:00]
-Warum lohnt sich die Instandsetzung statt eines Austauschs? Große Schiffspropeller aus CuAl10Fe5Ni5 erreichen bei Herstellern wie der Mecklenburger Metallguß GmbH (MMG) bis zu 160 Tonnen Gewicht und über 11 Meter Durchmesser. Ein Neuguss verschlingt enorme Schmelzenergie und Rohstoffe und führt zu langen Trockendock-Liegezeiten.
-Eine Lebenszyklusanalyse von SINTEF zeigt: Selbst zwei DED-Instandsetzungen über die Nutzungsdauer verursachen maximal 62 % der Treibhausgasemissionen eines kompletten Neugusses – vorausgesetzt die Reparatur erfolgt regional mit niedrigem Strom-CO2-Faktor statt weltweitem Schwertransport.
-Zusätzlich zählt die Betriebsphase: Sie macht über 90 % der Lebenszyklusemissionen eines Schiffsantriebs aus. Kavitationsrauheit erhöht den Treibstoffverbrauch typischerweise um 2 bis 8 %. Profiltreue Reparatur schont also Rohstoffe, Klima und Betriebskosten zugleich.
+- Größe (MMG Mecklenburger Metallguß): CuAl10Fe5Ni5-Propeller bis 160 t und > 11 m Durchmesser
+- Neuguss: enormer Schmelzenergie- und Rohstoffbedarf plus lange Trockendock-Liegezeiten
+- SINTEF-Ökobilanz (LCA): selbst 2 DED-Reparaturen erzeugen ≤ 62 % der Treibhausgase eines Neugusses (bei regionaler Reparatur mit niedrigem Strom-CO₂-Faktor)
+- Betriebsphase > 90 % der Lebenszyklusemissionen: Kavitationsrauheit erhöht Kraftstoffverbrauch um 2–8 %
 -->
 
 ---
@@ -115,23 +110,19 @@ layout: two-cols-header
 
 ## Anspruchsvoll für den Laser
 
-<v-clicks>
-
 - Hohe Wärmeleitfähigkeit (**42 W/(m·K)**)
 - Kupfer reflektiert Laserstrahlung stark
 - Aluminium bildet störende Oxidschicht (**Al₂O₃**)
-
-</v-clicks>
 
 </div>
 
 <div class="slide-source">Quellen: Deutsches Kupferinstitut (i006), IACS UR W24</div>
 
 <!--
-[Zeit: 3:00 - 4:10]
-Warum setzen Werften auf Nickel-Aluminium-Bronze (NAB)? Typisches CuAl10Fe5Ni5 (in der Schiffbau-Klassifikation IACS als CU3 geführt) erreicht mindestens 590 MPa Zugfestigkeit, dämpft Schwingungen gut und korrodiert im Meerwasser nur mit 0,05 bis 0,075 mm pro Jahr (freies Korrosionspotenzial −0,25 V gegen SCE laut DKI i006).
-Das Gefüge verbindet eine weiche kfz-α-Matrix mit harten intermetallischen κ-Ausscheidungen (κI bis κIV).
-Genau diese Kupfer-Aluminium-Basis macht dem Laser jedoch Arbeit: 42 W/(m·K) leiten die Prozesswärme schnell ab, Kupfer reflektiert Infrarot-Laserstrahlung stark und die hohe Sauerstoffaffinität des Aluminiums erzeugt leicht hochschmelzende Al₂O₃-Oxideinschlüsse sowie Gasporen.
+- CuAl10Fe5Ni5 (Schiffbau-Klasse IACS CU3): ≥ 590 MPa Zugfestigkeit, gute Schwingungsdämpfung
+- Meerwasserbeständigkeit (DKI i006): Abtrag nur 0,05–0,075 mm/Jahr, Korrosionspotenzial −0,25 V gegen SCE
+- Gefüge: weiche kfz-α-Matrix kombiniert mit harten intermetallischen κ-Ausscheidungen (κI bis κIV)
+- Laser-Hürden: 42 W/(m·K) hohe Wärmeableitung, starke IR-Reflexion durch Kupfer, hohe O₂-Affinität von Al (Al₂O₃-Oxideinschlüsse, Gasporen)
 -->
 
 ---
@@ -145,8 +136,8 @@ layout: section
 Wirkprinzip, Varianten, Werkstoffe und Nachbehandlung
 
 <!--
-[Zeit: 4:10 - 4:25]
-Nachdem Schadensmechanismus, Nachhaltigkeitshebel und Grundwerkstoff klar sind, schauen wir jetzt auf die schweißtechnische Lösung: Wie arbeitet das Laserauftragschweißen, welche Varianten gibt es, worauf kommt es bei den Werkstoffen an und wie sieht die Nachbehandlung aus?
+- Übergang zur schweißtechnischen Lösung
+- Überblick über die nächsten Folien: Wirkprinzip, Verfahrensvarianten, Werkstoff- und Gefügebalance, Nachbehandlung
 -->
 
 ---
@@ -156,22 +147,18 @@ image: /images/lmd-prozess.svg
 
 # Laserauftragschweißen repariert lokal mit schmaler Wärmeeinflusszone
 
-<v-clicks>
-
 - Feste, schmelzmetallurgische Verbindung zum Bauteil
-- Wärmeeinflusszone nur <span v-mark="{ color: '#D97706', type: 'underline', padding: 1, strokeWidth: 2, at: 1 }">**~100 µm**</span>
+- Wärmeeinflusszone nur <span class="key-underline">**~100 µm**</span>
 - Feines Gefüge: **5–10 µm** Korn statt 200–400 µm im Guss
-- Streckgrenze steigt um <span v-mark="{ color: '#D97706', type: 'underline', padding: 1, strokeWidth: 2, at: 2 }">**+60 bis +100 %**</span>
-
-</v-clicks>
+- Streckgrenze steigt um <span class="key-underline">**+60 bis +100 %**</span>
 
 <div class="slide-source">Quellen: Hemmann et al. (2008), Pi et al. (2025)</div>
 
 <!--
-[Zeit: 4:25 - 5:35]
-Beim koaxialen Laserauftragschweißen (in der Fachliteratur LMD oder L-DED) schmilzt ein fokussierter Laserstrahl lokal das Substrat auf, während Metallpulver unter Schutzgas direkt ins Schmelzbad gefördert wird. So entsteht eine porenarme, echte schmelzmetallurgische Bindung bei minimalem Verzug.
-Aus der deutschen Gießereipraxis an CuAl10Fe5Ni5 (Hemmann/MMG & Winkel/SLV M-V 2008) kennt man zudem eine wichtige Regel für Fehlstellen: Poren dürfen nicht einfach überschweißt werden, sondern werden im 3-Schritt-Verfahren defokussiert geöffnet, ohne Zusatz geglättet und erst dann aufgefüllt.
-Durch die hohen Abkühlraten bleibt die Wärmeeinflusszone rund 100 µm schmal. Die Korngröße sinkt von 200–400 µm im Guss auf 5–10 µm, wodurch die Streckgrenze um über 60 bis 100 % gegenüber Guss-NAB steigt.
+- Prinzip (Fachbegriffe LMD / L-DED): fokussierter Laser schmilzt Substrat lokal auf, Metallpulver unter Schutzgas direkt ins Schmelzbad
+- Ergebnis: porenarme, echte schmelzmetallurgische Bindung bei minimalem Verzug
+- Praxisregel für Poren (Hemmann/MMG & Winkel/SLV M-V 2008): 3-Schritt-Reparatur (defokussiert öffnen, ohne Zusatz glätten, dann auffüllen)
+- Hohe Abkühlraten: WEZ ~100 µm, Kornfeinung 5–10 µm statt 200–400 µm im Guss, Streckgrenze +60 bis +100 %
 -->
 
 ---
@@ -211,12 +198,10 @@ flowchart TD
 <div class="slide-source">Quellen: Iatan et al. (2025), Fraunhofer ILT, Ramoliya et al. (2025, BIAS)</div>
 
 <!--
-[Zeit: 5:35 - 7:00]
-In der Forschung haben sich vier komplementäre Laserstrategien etabliert (Fachbegriffe für Fragen):
-1. Kontinuierliches Auftragschweißen (cw-LMD): Ideal für größeren Volumenaufbau in ausgewaschenen Blattbereichen.
-2. Gepulstes Auftragschweißen (Pulsed LC): Kontrollierte Millisekunden-Pulse begrenzen die Wärmeaufnahme – optimal für dünnwandige Blattspitzen. Beispiel Iatan et al. (2025): 10,8 J, 3 ms, 42 Hz und 165 °C Vorwärmung mit Cu38Ni auf NAB.
-3. Extremes Hochgeschwindigkeits-Laserauftragschweißen (EHLA): Das Pulver schmilzt schon über dem Schmelzbad auf. Dadurch sinkt die Aufmischung stark, und perspektivisch lassen sich großflächige Schutzschichten (laut Fraunhofer ILT um 500 µm bei mehreren Quadratmetern pro Stunde) erzeugen.
-4. Laserdispergieren (Laser Melt Injection, LMI): Statt einer Vollbeschichtung werden Niobkarbid-Partikel (NbC, bis 40 %) in die NAB-Matrix injiziert. Ramoliya, Seefeld & Bohlen (BIAS Bremen, 2025) erzielen damit +ca. 69 % höhere Kavitationserosionsbeständigkeit bei rissfreiem Gefüge.
+- Kontinuierlich (cw-LMD): hoher Volumenaufbau für tiefe, ausgewaschene Blattmulden
+- Gepulst (Pulsed LC): Millisekunden-Pulse gegen Verzug an dünnen Spitzen (Iatan et al. 2025: 10,8 J, 3 ms, 42 Hz, 165 °C Vorwärmung, Cu38Ni)
+- Hochgeschwindigkeits-Laser (EHLA, Fraunhofer ILT): Pulver schmilzt über Schmelzbad, geringe Aufmischung, ~500 µm Schichten auf großen Flächen
+- Laserdispergieren (LMI, Ramoliya/BIAS 2025): bis 40 % NbC-Partikel in NAB-Matrix, +69 % Kavitationsschutz, rissfrei
 -->
 
 ---
@@ -236,22 +221,23 @@ layout: two-cols-header
 
 ::right::
 
-<div class="callout-warn" v-click="1">
+<div class="callout-warn">
   <strong>Wärmenachbehandlung nötig:</strong> Ohne Glühen entstehen spröde, korrosionsanfällige Phasen im Gefüge.
 </div>
 
-<div class="callout-amber" v-click="2">
+<div class="callout-amber">
   <strong>Nicht nur auf Härte setzen:</strong> Zu spröde Hartstoffe brechen unter Kavitationsschlägen aus.
 </div>
 
 <div class="slide-source">Quellen: Pi et al. (2025), Xu et al. (2023), Iatan et al. (2025), Adv. Eng. Mater. (2026)</div>
 
 <!--
-[Zeit: 7:00 - 8:10]
-Ein zentrales Ergebnis der Literatur ist ein metallurgischer Zielkonflikt: Hohe Abkühlraten machen die Schicht zwar härter, garantieren aber noch keine Langlebigkeit. Erst eine ausgewogene Werkstoff- und Gefügebalance aus Härte und Zähigkeit gegen Kavitationserosion sowie elektrochemischer Phasenstabilität gegen Meerwasserkorrosion schützt zuverlässig vor beiden Mechanismen.
-Pi et al. (2025) zeigten bei artgleich lasergeschweißter Mangan-Aluminium-Bronze (MAB As-clad, 1600 W, 6 mm/s): Die Härte steigt um knapp 15 % auf 278 HB, zugleich steigt aber der Korrosionsstrom um +18,68 % wegen vermehrter β- und reaktiver κ-Phasen (bei bis zu <−30 % geringerer Duktilität).
-Erst eine abgestimmte Streckenenergie (Hyatt et al. 1998) oder eine Wärmenachbehandlung (PWHT, z. B. Abschrecken bei 900 °C oder Anlassen bei 500–675 °C nach Xu et al. 2023) stabilisiert das Gefüge.
-Alternativ überzeugen Kupfer-Nickel-Legierungen wie Cu38Ni (304 HV0,2, 7× bessere Korrosionsbeständigkeit, Kavitationstest noch offen) oder artfremde Schichten wie Hastelloy C276 (352 HV0,1, −91,3 % Korrosionsstromdichte in 3,5 % NaCl). Spröde Hartstoffe wie WC oder überdosiertes TiC hingegen neigen unter Kavitationsschlägen zum Ausbrechen („Chipping“).
+- Zielkonflikt: hohe Abkühlrate steigert Härte, garantiert aber keinen Korrosions- oder Kavitationsschutz
+- Werkstoff- und Gefügebalance nötig: Härte + Zähigkeit gegen Kavitation, elektrochemische Phasenstabilität gegen Meerwasser
+- Artgleich unbehandelt (Pi et al. 2025, MAB 1600 W, 6 mm/s): Härte +15 % (278 HB), aber Korrosionsstrom +18,68 % (β-/κ-Phasen) und Duktilität < −30 %
+- Abhilfe: abgestimmte Streckenenergie (Hyatt et al. 1998) oder Wärmenachbehandlung (Xu et al. 2023: 500–675 °C Anlassen / 900 °C Lösungsglühen)
+- Alternativen: Cu38Ni (304 HV0,2, 7× Korrosionsschutz, Kavitationstest offen) oder Hastelloy C276 (352 HV0,1, −91,3 % Korrosionsstrom in 3,5 % NaCl)
+- Zu spröde Hartstoffe (WC, überdosiertes TiC): Ausbrechen („Chipping“) unter Kavitationsschlägen
 -->
 
 ---
@@ -261,17 +247,17 @@ layout: default
 # Nachbehandlung nach dem Schweißen sichert Gefüge, Form und Lebensdauer
 
 <div class="process-grid">
-  <div v-click="1" class="process-step">
+  <div class="process-step">
     <div class="step-num">Schritt 1</div>
     <h2>Wärmebehandlung</h2>
     <p>Gezieltes Glühen (500–675 °C) baut Eigenspannungen ab und wandelt korrosionsanfällige Phasen um.</p>
   </div>
-  <div v-click="2" class="process-step">
+  <div class="process-step">
     <div class="step-num">Schritt 2</div>
     <h2>Schleifen &amp; Polieren</h2>
     <p>Mechanische Nacharbeit stellt das exakte Blattprofil wieder her und reduziert Strömungsverluste.</p>
   </div>
-  <div v-click="3" class="process-step step-accent">
+  <div class="process-step step-accent">
     <div class="step-num">Schritt 3</div>
     <h2>Prüfung &amp; Peening</h2>
     <p>Eindringprüfung sichert Rissfreiheit. Laser-Hämmern bringt schützende Druckeigenspannungen ein.</p>
@@ -281,11 +267,9 @@ layout: default
 <div class="slide-source">Quellen: Xu et al. (2023), ISO 484, IACS UR W24, Li et al. (2023)</div>
 
 <!--
-[Zeit: 8:10 - 9:10]
-Mit dem eigentlichen Schweißen ist die Reparatur noch nicht fertig – erst die dreistufige Nachbehandlung entscheidet über die Lebensdauer auf See:
-Erstens Wärmebehandlung: Je nach Werkstoff und Blattzone verlangt die Klassifikationsvorschrift (IACS UR W24) kontrolliertes Spannungsarmglühen mit langsamer Abkühlung (≤ 50 °C/h bis 200 °C), während Studien wie Xu et al. (2023) zeigen, dass gezieltes Anlassen bei 500–675 °C oder Lösungsglühen bei 900 °C reaktive κ-Phasen eindämmt.
-Zweitens Schleifen und Polieren: Auftragschichten haben eine erhöhte Oberflächenrauheit (Guo et al. dokumentieren einen Anstieg beim gepulsten Laserumschmelzen von 0,4 auf 1,34 µm). Zur Einhaltung der strengen Propeller-Toleranzen nach ISO 484 und gegen neue Kavitationskeime wird das Profil exakt geschliffen und poliert.
-Drittens Prüfung und Peening: Pflicht ist eine zerstörungsfreie Eindringprüfung auf Oberflächenrisse (ISO 3452-1). Als moderner Zusatzschritt erzeugt Laser Shock Peening (Li et al. 2023) tiefe Druckeigenspannungen und kompensiert thermische Zugeigenspannungen aus dem Schweißprozess.
+- Schritt 1 Wärmebehandlung: Spannungsarmglühen nach IACS UR W24 (≤ 50 °C/h bis 200 °C), gezieltes Glühen 500–675 °C bzw. 900 °C gegen reaktive κ-Phasen (Xu et al. 2023)
+- Schritt 2 Schleifen & Polieren: Rauheit aus Laserprozess reduzieren (Guo et al.: 0,4 auf 1,34 µm), Blattprofil nach ISO 484 herstellen gegen neue Kavitationskeime
+- Schritt 3 Prüfung & Peening: zerstörungsfreie Eindringprüfung auf Risse (ISO 3452-1), optional Laser Shock Peening (Li et al. 2023) für tiefe Druckeigenspannungen
 -->
 
 ---
@@ -334,12 +318,10 @@ layout: default
 <div class="slide-source">Quellen: Projekt Bross (Fraunhofer LBF), Moilanen (Tampere Univ.), Sun et al. (2022)</div>
 
 <!--
-[Zeit: 9:10 - 10:15]
-Wie ordnet sich der Laser gegenüber Alternativen ein?
-Konventionelles WIG- und MSG-Schweißen ist in den Werftnormen verankert, bringt aber viel Wärme und Verzug ins Blatt.
-Drahtbasiertes Lichtbogen-Auftragschweißen (WAAM / DED-Arc) punktet mit hoher Abschmelzleistung für ganze Blattspitzen – im deutschen Verbundprojekt „Bross“ liegen dafür bereits Meerwasser-Wöhlerlinien vor – hat aber gröbere Gefüge und stärkere Anisotropie.
-Kaltgasspritzen (Cold Spray) und Hochgeschwindigkeits-Flammspritzen (HVOF) vermeiden Substrataufschmelzen komplett, erreichen aber keine schmelzmetallurgische Bindung.
-Der Laser (inklusive EHLA und Laserdispergieren) positioniert sich genau dazwischen: schmelzmetallurgisch angebunden, feinkörnig und verzugsarm. Zukunftspfade sind zudem Unterwasser-Lasercladding ohne Trockendock (Feng et al. 2018, Sun et al. 2022).
+- WIG / MSG: in Werftnormen etabliert, aber hoher Wärmeeintrag und starker Verzug
+- WAAM / DED-Arc (Projekt Bross, Fraunhofer LBF): hohe Abschmelzleistung für großes Volumen, Meerwasser-Wöhlerlinien vorhanden, aber gröberes Gefüge und Anisotropie
+- Kaltgas- (Cold Spray) & Flammspritzen (HVOF): kein Aufschmelzen, aber nur mechanische statt schmelzmetallurgischer Bindung
+- Laserauftragschweißen (inkl. EHLA / LMI): schmelzmetallurgisch, feinkörnig, verzugsarm – Zukunftstrend: Unterwasser-Lasercladding (Feng et al. 2018, Sun et al. 2022)
 -->
 
 ---
@@ -349,29 +331,25 @@ image: /images/iacs-zonen.svg
 
 # Die größte Hürde liegt heute nicht im Laser, sondern in Zulassung und Langzeitdaten
 
-<v-clicks>
-
 - **Schiffsklassen-Regeln** setzen bisher auf Lichtbogenschweißen
 - Hochbelastete **Blattwurzel (Zone A)** ohne Freigabe gesperrt
 - Enge **Formtoleranzen** erfordern präzise Nacharbeit
-- <span v-mark="{ color: '#D97706', type: 'underline', padding: 1, strokeWidth: 2, at: 4 }">**Fehlende Daten**</span>: Umwandlung, Meerwasser-Ermüdung, Randkorrosion
-
-</v-clicks>
+- <span class="key-underline">**Fehlende Daten**</span>: Umwandlung, Meerwasser-Ermüdung, Randkorrosion
 
 <div class="slide-source">Quellen: IACS UR W24 (2024), Orzolek et al. (2022), Zhang et al. (2025)</div>
 
 <!--
-[Zeit: 10:15 - 11:20]
-Warum wird trotzdem noch nicht jeder Großpropeller standardmäßig per Laser repariert? Die Hürden liegen weniger in der Strahlquelle als in Regelwerk und Langzeitdaten.
-Die weltweit maßgebliche Vorschrift der Klassifikationsgesellschaften (IACS UR W24, Rev. 5 / Corr. 1, 2024) teilt Propellerblätter in die Zonen A, B und C. In der hochbelasteten Blattwurzel-Zone A ist Schweißen grundsätzlich nur per Sondergenehmigung und mit streng kontrolliertem Spannungsarmglühen (≤ 50 °C/h bis 200 °C) erlaubt. Zudem empfiehlt UR W24 bisher E-Hand und MSG – Laserprozesse erfordern daher eine gesonderte Zulassung (etwa über DIN EN ISO 15614-7 und AM-Richtlinien wie DNV-ST-B203).
-Wissenschaftlich fehlen vor allem drei Bausteine: ZTU-/CCT-Umwandlungsdiagramme speziell für Laser-NAB (Orzolek et al. 2022), Meerwasser-Wöhlerlinien im sehr hohen Schwingspielbereich inklusive Eigenspannungsbewertung (Zhang et al. 2025) sowie Tests zur galvanischen Randzonenkorrosion bei partiell artfremden Schichten.
+- Regelwerk IACS UR W24 (Rev. 5 / Corr. 1, 2024): Blattzonen A, B und C
+- Zone A (Blattwurzel): Schweißen nur mit Sondergenehmigung und kontrolliertem Spannungsarmglühen (≤ 50 °C/h bis 200 °C)
+- Bisher E-Hand und MSG im Fokus: Laser erfordert Einzelzulassung (DIN EN ISO 15614-7, DNV-ST-B203)
+- Offene Forschungslücken: ZTU-/CCT-Diagramme für Laser-NAB (Orzolek et al. 2022), Meerwasser-Wöhlerlinien im VHCF-Bereich (Zhang et al. 2025), galvanische Randzonenkorrosion
 -->
 
 ---
 layout: statement
 ---
 
-# Nachhaltige Propellerreparatur gelingt, wenn <span v-mark="{ color: '#D97706', type: 'underline', padding: 1, strokeWidth: 2, at: 1 }">Laserprozess</span>, <span v-mark="{ color: '#D97706', type: 'underline', padding: 1, strokeWidth: 2, at: 2 }">Wärmenachbehandlung</span> und <span v-mark="{ color: '#D97706', type: 'underline', padding: 1, strokeWidth: 2, at: 3 }">Klassenzulassung</span> zusammenpassen.
+# Nachhaltige Propellerreparatur gelingt, wenn <span class="key-underline">Laserprozess</span>, <span class="key-underline">Wärmenachbehandlung</span> und <span class="key-underline">Klassenzulassung</span> zusammenpassen.
 
 <div class="anchor-grid">
   <div class="anchor-card">1. Reparieren statt Neuguss</div>
@@ -382,12 +360,10 @@ layout: statement
 <div class="qa-hint">Vielen Dank für eure Aufmerksamkeit · Zeit für Fragen und Diskussion</div>
 
 <!--
-[Zeit: 11:20 - 12:00]
-Zum Abschluss in drei Kernaussagen zusammengefasst:
-Erstens: Kavitation plus Meerwasserkorrosion schädigen überadditiv – lokale Instandsetzung statt Neuguss spart massiv Ressourcen, Energie und Kraftstoff im Betrieb.
-Zweitens: Laserauftragschweißen liefert feine, schmelzmetallurgisch angebundene Schichten mit minimaler Wärmeeinflusszone, erfordert aber abgestimmte Werkstoffe und eine gezielte Nachbehandlung.
-Drittens: Der nächste Schritt für den breiten Einsatz liegt bei abgesicherten Meerwasser-Wöhlerlinien und der Einbindung des Lasers in Klassifikationsregeln wie IACS UR W24.
-Damit sind wir genau bei 12 Minuten – vielen Dank und ich freue mich auf eure Fragen!
+- 1. Reparieren statt Neuguss: überadditive Schädigung stoppen, Ressourcen, Energie und Kraftstoff sparen
+- 2. Prozess und Nachbehandlung abstimmen: feinkörnige, schmelzmetallurgische Schicht mit richtiger Werkstoffbalance und Wärmebehandlung
+- 3. Daten und Normen schließen: Meerwasser-Wöhlerlinien absichern und Laser in IACS UR W24 verankern
+- Abschluss: Dank ans Publikum und Überleitung zur Fragerunde
 -->
 
 ---
@@ -425,5 +401,5 @@ layout: two-cols-header
 </ul>
 
 <!--
-Referenzfolie für das Q&A und zur vollständigen Dokumentation der verwendeten Studien, Normen und Praxisberichte.
+- Referenzfolie für Rückfragen zur verwendeten Fachliteratur, zu Normen und zu Praxisberichten
 -->

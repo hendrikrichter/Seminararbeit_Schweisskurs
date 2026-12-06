@@ -490,3 +490,10 @@
   margin-bottom: 0.42rem;
   line-height: 1.38;
 }
+
+.key-underline {
+  text-decoration: underline;
+  text-decoration-color: var(--accent-amber);
+  text-decoration-thickness: 2.5px;
+  text-underline-offset: 4px;
+}
