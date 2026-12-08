@@ -1,7 +1,7 @@
 ---
 theme: default
-title: Kavitationsbeständige Instandsetzung von Schiffspropellern
-info: "Schweißtechnik · IAM-WK, KIT · Dozent: Dr. Majid Farajian · Felix Liebelt, Hendrik Richter"
+title: Instandsetzung von Schiffspropellern mittels Laserauftragsschweißen
+info: "Schweißtechnik · IAM-WK, KIT · Dozent: Dr. Majid Farajian · Hendrik Richter, Felix Liebelt"
 colorSchema: light
 aspectRatio: 16/9
 canvasWidth: 980
@@ -15,92 +15,94 @@ drawings:
 layout: cover
 ---
 
-<div class="cover-kicker">Schweißtechnik · IAM-WK · KIT Karlsruhe</div>
+<div class="cover-top-row">
+  <div class="cover-kicker">Schweißtechnik · IAM-WK · Karlsruher Institut für Technologie (KIT)</div>
+  <svg width="68" height="29" viewBox="0 0 112 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0 10L10 0H26V48H0V10Z" fill="#009682"/>
+    <text x="34" y="34" font-family="Arial, sans-serif" font-weight="800" font-size="32" fill="#002D4C" letter-spacing="1">KIT</text>
+  </svg>
+</div>
 
-# Wie Laserauftragschweißen die Lebensdauer geschädigter Schiffspropeller verlängert
+# Instandsetzung von Schiffspropellern mittels Laserauftragsschweißen
 
 <div class="cover-divider"></div>
 
-Kavitationsbeständige Instandsetzung von Nickel-Aluminium-Bronze
+**Hendrik Richter · Felix Liebelt**
 
-**Felix Liebelt · Hendrik Richter**
-
-<div class="cover-lecturer">Dozent: Dr. Majid Farajian</div>
+<div class="cover-lecturer">Dozent: Dr. Majid Farajian · 07.12.2026</div>
 
 <!--
-- Großcontainerschiff-Propeller aus Nickel-Aluminium-Bronze (NAB): bis 160 t Gewicht, hoher Energie- und Materialeinsatz
-- Leitfrage: Kavitationsgeschädigte Schiffspropeller statt Neuguss präzise, korrosionsbeständig und nachhaltig per Laserauftragschweißen reparieren
+- Begrüßung und Vorstellung des Themas: Instandsetzung von Schiffspropellern mittels Laserauftragsschweißen
+- Fokus auf Nickel-Aluminium-Bronze-Propeller (NAB), die im Schiffsbetrieb stark durch Kavitation geschädigt werden
+- Leitfrage: Wie lassen sich lokale Kavitationsschäden schweißtechnisch präzise und werkstoffgerecht instand setzen?
 -->
 
 ---
-layout: image-left
-image: /images/kavitation-synergie.svg
+layout: default
+section: Agenda
 ---
 
-# Kavitation und Meerwasserkorrosion zerstören Propellerblätter überadditiv
+# Agenda
 
-- <span class="key-underline">**56 % Synergieanteil**</span> am Abtrag von Gussbronze
-- Korrosion greift gezielt **Phasengrenzen** im Gefüge an
-- Kollabierende Dampfblasen öffnen **5–10 µm** Mikrorisse
-- **Folge:** Lochfraß, Rauheit und Kantenabtrag
-
-<div class="slide-source">Quelle: Basumatary &amp; Wood (2017), Wear</div>
-
-<!--
-- Saugseite des Blatts: lokaler Druckabfall unter Dampfdruck, Bildung und Kollaps von Dampfblasen
-- Blasenimplosion: schnelle Flüssigkeits-Mikrojets treffen die Oberfläche zyklisch
-- Synergie mit Meerwasser (Basumatary & Wood 2017): 56 % des Massenverlusts bei Guss-NAB (52 % bei WAAM-NAB)
-- Mikrogalvanischer Angriff an α/κ-Phasengrenzen, 5–10 µm Mikrorisse wachsen entlang Korngrenzen, Ausbruch ganzer Partikel
--->
-
----
-layout: fact
----
-
-<div class="fact-hero">≤ 62 % CO₂</div>
-
-# Lokale Instandsetzung schlägt den Neuguss ökologisch und wirtschaftlich
-
-<div class="kpi-grid">
-  <div class="kpi-card">
-    <div class="kpi-value">Bis 160 t</div>
-    <div class="kpi-label">Gewicht großer Bronze-Propeller bei über 11 m Durchmesser</div>
+<div class="agenda-grid">
+  <div class="agenda-card">
+    <div class="agenda-card-num">Abschnitt 1</div>
+    <h2>1. Grundlagen</h2>
+    <ul>
+      <li><strong>1.1 Schiffspropeller:</strong> NAB-Propeller &amp; Kavitation</li>
+      <li><strong>1.2 Laserauftragsschweißen:</strong> Verfahrensprinzip &amp; Werkstoffhürden</li>
+    </ul>
   </div>
-  <div class="kpi-card">
-    <div class="kpi-value">≤ 62 % Emissionen</div>
-    <div class="kpi-label">Selbst zwei Laser-Reparaturen sparen deutlich CO₂ vs. Neuguss</div>
+  <div class="agenda-card">
+    <div class="agenda-card-num">Abschnitt 2</div>
+    <h2>2. Instandsetzung von Schiffspropellern</h2>
+    <ul>
+      <li>Reparaturablauf am Propellerblatt</li>
+      <li>Ergebnisse aus aktuellen Studien (artgleich &amp; gepulst artfremd)</li>
+    </ul>
   </div>
-  <div class="kpi-card">
-    <div class="kpi-value">2–8 %</div>
-    <div class="kpi-label">Mehr Kraftstoffverbrauch durch raue, geschädigte Blätter</div>
+  <div class="agenda-card">
+    <div class="agenda-card-num">Abschnitt 3</div>
+    <h2>3. Vorteile Laserauftragsschweißen</h2>
+    <ul>
+      <li>Thermische Präzision &amp; Gefügeverbesserung</li>
+      <li>Wirtschaftlicher und technischer Nutzen gegenüber Neuguss</li>
+    </ul>
+  </div>
+  <div class="agenda-card">
+    <div class="agenda-card-num">Abschnitt 4</div>
+    <h2>4. Fazit und Ausblick</h2>
+    <ul>
+      <li>Einordnung: aktueller Labor- und Forschungsstand</li>
+      <li>Offene Hürden auf dem Weg in die industrielle Praxis</li>
+    </ul>
   </div>
 </div>
 
-<div class="slide-source">Quellen: MMG Mecklenburger Metallguß, SINTEF-Ökobilanz (LCA)</div>
-
 <!--
-- Größe (MMG Mecklenburger Metallguß): CuAl10Fe5Ni5-Propeller bis 160 t und > 11 m Durchmesser
-- Neuguss: enormer Schmelzenergie- und Rohstoffbedarf plus lange Trockendock-Liegezeiten
-- SINTEF-Ökobilanz (LCA): selbst 2 DED-Reparaturen erzeugen ≤ 62 % der Treibhausgase eines Neugusses (bei regionaler Reparatur mit niedrigem Strom-CO₂-Faktor)
-- Betriebsphase > 90 % der Lebenszyklusemissionen: Kavitationsrauheit erhöht Kraftstoffverbrauch um 2–8 %
+- Kurzer Überblick über den Aufbau des Vortrags:
+  1. Grundlagen zu NAB-Schiffspropellern, Kavitation und Laserauftragsschweißen
+  2. Konkrete Umsetzung und Studienergebnisse zur Instandsetzung
+  3. Zentrale Vorteile des Verfahrens
+  4. Fazit und realistischer Ausblick auf den aktuellen Entwicklungsstand
 -->
 
 ---
 layout: two-cols-header
+section: 1. Grundlagen › 1.1 Schiffspropeller
 ---
 
-# Nickel-Aluminium-Bronze ist ideal fürs Meer, aber anspruchsvoll für den Laser
+# Nickel-Aluminium-Bronze (NAB) ist der Standardwerkstoff für Schiffspropeller
 
 ::left::
 
 <div class="panel-card panel-card-navy">
 
-## Ideal fürs Meer
+## Werkstoffprofil (CuAl10Fe5Ni5)
 
-- Standard-Propellerlegierung (**CuAl10Fe5Ni5**)
-- Hohe Zugfestigkeit (**≥ 590 MPa**)
-- Sehr geringer Meerwasser-Abtrag (**0,05–0,075 mm/Jahr**)
-- Zähe Grundmatrix mit harten Ausscheidungen
+- Standard-Propellerlegierung nach Schiffbauklasse **IACS CU3**
+- Hohe Zugfestigkeit (**≥ 590 MPa**) bei guter Schwingungsdämpfung
+- Sehr geringer Meerwasser-Abtrag (**0,05–0,075 mm/Jahr**) durch schützende Passivschicht
 
 </div>
 
@@ -108,298 +110,238 @@ layout: two-cols-header
 
 <div class="panel-card panel-card-accent">
 
-## Anspruchsvoll für den Laser
+## Gefüge &amp; Einsatzgrenzen
 
-- Hohe Wärmeleitfähigkeit (**42 W/(m·K)**)
-- Kupfer reflektiert Laserstrahlung stark
-- Aluminium bildet störende Oxidschicht (**Al₂O₃**)
+- **Duktile kfz-α-Matrix** kombiniert mit harten intermetallischen **κ-Ausscheidungen** (κI–κIV) und geringem Rest-β'-Martensit
+- Hohe mechanische und hydrodynamische Dauerbelastung am Propellerblatt
+- Trotz guter Grundbeständigkeit anfällig für **lokale Kavitationsschäden**
 
 </div>
 
-<div class="slide-source">Quellen: Deutsches Kupferinstitut (i006), IACS UR W24</div>
+<div class="slide-source">Quellen: Deutsches Kupferinstitut (DKI i006), IACS UR W24</div>
 
 <!--
-- CuAl10Fe5Ni5 (Schiffbau-Klasse IACS CU3): ≥ 590 MPa Zugfestigkeit, gute Schwingungsdämpfung
-- Meerwasserbeständigkeit (DKI i006): Abtrag nur 0,05–0,075 mm/Jahr, Korrosionspotenzial −0,25 V gegen SCE
-- Gefüge: weiche kfz-α-Matrix kombiniert mit harten intermetallischen κ-Ausscheidungen (κI bis κIV)
-- Laser-Hürden: 42 W/(m·K) hohe Wärmeableitung, starke IR-Reflexion durch Kupfer, hohe O₂-Affinität von Al (Al₂O₃-Oxideinschlüsse, Gasporen)
+- Im Fokus dieses Vortrags stehen ausschließlich Schiffspropeller aus Nickel-Aluminium-Bronze (NAB), typisch CuAl10Fe5Ni5 (IACS-Klasse CU3)
+- Eigenschaften: mindestens 590 MPa Zugfestigkeit, gute Dämpfung und stabile Passivschicht im Meerwasser (nur 0,05–0,075 mm Abtrag pro Jahr)
+- Gefüge: weiche, zähe α-Kupfermatrix mit eingelagerten harten κ-Phasen (Eisen- und Nickel-reich)
+- Problem im Betrieb: Bei starker Strömungsbelastung greift Kavitation genau diese Oberfläche lokal an
 -->
 
 ---
-layout: section
+layout: image-left
+image: /images/kavitation-synergie.svg
+section: 1. Grundlagen › 1.1 Schiffspropeller
 ---
 
-<div class="section-bar"></div>
+# Kavitation entsteht durch lokalen Druckabfall und zerstört die Blattoberfläche
 
-# Wie repariert der Laser das Propellerblatt?
+- **Dampfblasenbildung:** Auf der Propeller-Saugseite sinkt der lokale Druck unter den Dampfdruck des Wassers
+- **Blasenimplosion:** In Zonen höheren Drucks kollabieren die Blasen schlagartig und erzeugen schnelle **Flüssigkeits-Mikrojets**
+- **Werkstoffschädigung:** Zyklische Druckstöße öffnen **5–10 µm** Mikrorisse bevorzugt an α/κ-Phasengrenzen
+- **Verstärkung im Meerwasser:** Überadditive Wechselwirkung mit Korrosion (**56 % Synergieanteil** bei Guss-NAB) führt zu Lochfraß und Kantenabtrag
 
-Wirkprinzip, Varianten, Werkstoffe und Nachbehandlung
+<div class="slide-source">Quelle: Basumatary &amp; Wood (2017), Wear</div>
 
 <!--
-- Übergang zur schweißtechnischen Lösung
-- Überblick über die nächsten Folien: Wirkprinzip, Verfahrensvarianten, Werkstoff- und Gefügebalance, Nachbehandlung
+- Kavitation Schritt für Schritt erklärt:
+  1. Hohe Strömungsgeschwindigkeit an der Saugseite des Propellerblatts führt zu lokalem Druckabfall unter den Dampfdruck.
+  2. Es bilden sich Dampfblasen, die mit der Strömung in Bereiche höheren Drucks transportiert werden.
+  3. Dort implodieren die Blasen asymmetrisch; es entstehen hochenergetische Mikrojets und lokale Stoßwellen.
+  4. Diese zyklischen Stöße reißen 5–10 µm Mikrorisse entlang der α/κ-Phasengrenzen auf; Meerwasserkorrosion verstärkt den Abtrag überadditiv (56 % Synergieanteil nach Basumatary & Wood 2017).
+-->
+
+---
+layout: two-cols-header
+section: 1. Grundlagen › 1.2 Laserauftragsschweißen
+---
+
+# Laserauftragsschweißen verbindet lokal, stellt bei NAB aber hohe Prozessanforderungen
+
+::left::
+
+<div class="panel-card panel-card-navy">
+
+## Verfahrensprinzip (LMD / Laser Cladding)
+
+- Fokussierter Laserstrahl erzeugt ein lokal begrenztes Schmelzbad auf dem Substrat
+- Metallpulver (koaxiale Düse) oder Draht wird unter **Schutzgas** zugeführt
+- Es entsteht eine **dichte, schmelzmetallurgische Bindung** mit geringer Aufmischung
+
+</div>
+
+::right::
+
+<div class="panel-card panel-card-accent">
+
+## Werkstoffhürden bei NAB
+
+- **Hohe Wärmeleitfähigkeit (42 W/(m·K)):** rasche Wärmeableitung aus der Prozesszone
+- **Starke optische Reflexion:** Kupfermatrix reflektiert Nahinfrarot-Laserstrahlung stark
+- **Al₂O₃-Oxidschicht:** hohe O₂-Affinität von Aluminium birgt Poren- und Einschlussrisiko
+
+</div>
+
+<div class="slide-source">Quellen: Iatan et al. (2025), Deutsches Kupferinstitut (DKI i006)</div>
+
+<!--
+- Übergang zu 1.2 Grundlagen Laserauftragsschweißen (LMD / Laser Metal Deposition):
+- Prinzip: Ein Laserstrahl schmilzt die Bauteiloberfläche lokal auf, während metallischer Zusatzwerkstoff unter Schutzgas zugeführt wird.
+- Bei NAB-Propellern gibt es drei werkstoffspezifische Hürden:
+  1. 42 W/(m·K) Wärmeleitfähigkeit leitet Wärme schnell ab.
+  2. Die hohe optische Reflexion der Kupfermatrix erschwert die Laser-Einkopplung (wie Iatan et al. 2025 explizit beschreiben).
+  3. Aluminium bildet stabile Oxide (Al2O3), was sauberes Schutzgas und angepasste Parameter erfordert.
 -->
 
 ---
 layout: image-left
 image: /images/lmd-prozess.svg
+section: 2. Instandsetzung von Schiffspropellern
 ---
 
-# Laserauftragschweißen repariert lokal mit schmaler Wärmeeinflusszone
+# Lokale Instandsetzung erzeugt eine schmale WEZ und feines Gefüge
 
-- Feste, schmelzmetallurgische Verbindung zum Bauteil
-- Wärmeeinflusszone nur <span class="key-underline">**~100 µm**</span>
-- Feines Gefüge: **5–10 µm** Korn statt 200–400 µm im Guss
-- Streckgrenze steigt um <span class="key-underline">**+60 bis +100 %**</span>
+- **Vorbereitung &amp; Aufbau:** Defektzone reinigen/vorbereiten, anschließend schichtweiser Pulverauftrag unter Schutzgas (z. B. 3-Schritt-Ablauf für Poren)
+- **Schmale Wärmeeinflusszone:** Thermische Beeinflussung bleibt auf **~100 µm** begrenzt
+- **Kornfeinung durch rasche Erstarrung:** Feines Gefüge (**5–10 µm**) statt grobem Gussgefüge; ausgewogeneres Verhältnis von **α- zu (β + κ)-Phasen**
+- **Metallurgische Qualität:** Riss- und porenfreie Anbindung ohne Elementsegregation an der Grenzfläche
 
 <div class="slide-source">Quellen: Hemmann et al. (2008), Pi et al. (2025)</div>
 
 <!--
-- Prinzip (Fachbegriffe LMD / L-DED): fokussierter Laser schmilzt Substrat lokal auf, Metallpulver unter Schutzgas direkt ins Schmelzbad
-- Ergebnis: porenarme, echte schmelzmetallurgische Bindung bei minimalem Verzug
-- Praxisregel für Poren (Hemmann/MMG & Winkel/SLV M-V 2008): 3-Schritt-Reparatur (defokussiert öffnen, ohne Zusatz glätten, dann auffüllen)
-- Hohe Abkühlraten: WEZ ~100 µm, Kornfeinung 5–10 µm statt 200–400 µm im Guss, Streckgrenze +60 bis +100 %
+- Konkrete Umsetzung bei Schiffspropellern:
+- Nach Vorbereitung der geschädigten Stelle (Reinigen / ggf. 3-Schritt-Vorbereitung bei Guss-Poren nach Hemmann et al. 2008) wird lokal per Laserauftragsschweißen aufgebaut.
+- Pi et al. (2025) zeigen für laserauftragsgeschweißtes Propeller-Material (ZCuAl8Mn13Fe3Ni2): schmale WEZ (~100 µm), starke Kornfeinung auf 5–10 µm und eine dichte, fehlerfreie Grenzfläche ohne Elementsegregation.
 -->
 
 ---
 layout: default
+section: 2. Instandsetzung von Schiffspropellern
 ---
 
-# Vier Laserstrategien decken vom dünnen Blattende bis zur Hartstoffschicht alles ab
+# Aktuelle Studien zeigen erfolgreiche Schichtsysteme für NAB-Propeller
 
-<div class="mermaid-wrap">
-
-```mermaid
-%%{init: {'flowchart': {'nodeSpacing': 18, 'rankSpacing': 34, 'padding': 10}, 'themeVariables': {'fontSize': '15px'}}}%%
-flowchart TD
-    A["Schaden am Propellerblatt"] --> B1["Kontinuierliches<br/>Auftragschweißen"]
-    A --> B2["Gepulstes<br/>Auftragschweißen"]
-    A --> B3["Hochgeschwindigkeits-<br/>Laser (EHLA)"]
-    A --> B4["Laserdispergieren<br/>mit Karbid-Partikeln"]
-
-    B1 --> C1["Tiefe Mulden<br/>auffüllen"]
-    B2 --> C2["Wenig Verzug an<br/>dünnen Spitzen"]
-    B3 --> C3["Dünne Schichten<br/>für große Flächen"]
-    B4 --> C4["Hartstoffe in Bronze<br/>+69 % Schutz"]
-
-    style A fill:#0F3D5E,color:#FFFFFF,stroke:#0F3D5E
-    style B1 fill:#EEF3F8,color:#0F172A,stroke:#0F3D5E
-    style B2 fill:#EEF3F8,color:#0F172A,stroke:#0F3D5E
-    style B3 fill:#EEF3F8,color:#0F172A,stroke:#0F3D5E
-    style B4 fill:#FEF3C7,color:#0F172A,stroke:#B45309
-    style C1 fill:#FFFFFF,color:#334155,stroke:#CBD5E1
-    style C2 fill:#FFFFFF,color:#334155,stroke:#CBD5E1
-    style C3 fill:#FFFFFF,color:#334155,stroke:#CBD5E1
-    style C4 fill:#FEF3C7,color:#92400E,stroke:#B45309
-```
-
-</div>
-
-<div class="slide-source">Quellen: Iatan et al. (2025), Fraunhofer ILT, Ramoliya et al. (2025, BIAS)</div>
-
-<!--
-- Kontinuierlich (cw-LMD): hoher Volumenaufbau für tiefe, ausgewaschene Blattmulden
-- Gepulst (Pulsed LC): Millisekunden-Pulse gegen Verzug an dünnen Spitzen (Iatan et al. 2025: 10,8 J, 3 ms, 42 Hz, 165 °C Vorwärmung, Cu38Ni)
-- Hochgeschwindigkeits-Laser (EHLA, Fraunhofer ILT): Pulver schmilzt über Schmelzbad, geringe Aufmischung, ~500 µm Schichten auf großen Flächen
-- Laserdispergieren (LMI, Ramoliya/BIAS 2025): bis 40 % NbC-Partikel in NAB-Matrix, +69 % Kavitationsschutz, rissfrei
--->
-
----
-layout: two-cols-header
----
-
-# Mehr Härte allein reicht nicht – das Gefüge braucht Balance aus Kavitations- und Korrosionsschutz
-
-::left::
-
-| Zusatzwerkstoff | Härte | Korrosion / Schutz |
+| Kriterium | Artgleiches Laser Cladding (Pi et al. 2025) | Gepulstes Laser Cladding (Iatan et al. 2025) |
 | :--- | :--- | :--- |
-| Artgleich, unbehandelt | höher (+15 %) | **+19 %** mehr Korrosion |
-| Artgleich + Glühen | ausgewogen | Korrosion gestoppt |
-| Kupfer-Nickel (gepulst) | hoch | **7×** beständiger |
-| Nickel-Superlegierung | sehr hoch | **−91 %** Korrosion |
+| **Substrat &amp; Zusatz** | `ZCuAl8Mn13Fe3Ni2` auf gleichem Propeller-Guss | **Cu38Ni**-Pulver auf gegossenem NAB-Propeller |
+| **Prozessführung** | Kontinuierliches Laserauftragsschweißen | **Gepulster Laser** (Trumpf TruPulse 556, koaxiale Düse Precitec WC 50) |
+| **Gefüge &amp; Anbindung** | Ausgewogenes α / (β+κ)-Verhältnis, fehlerfreie Grenzfläche | Rissfreie Schicht, definierte Übergangszone trotz hoher Cu-Reflexion |
+| **Härte &amp; Mechanik** | Signifikante Härtesteigerung (**+14,88 %**), Streckgrenze **+60–100 %** | Mikrohärte bis **304 HV0,2** |
+| **Korrosion / Besonderheit** | Chemisch kompatibel zum Substrat (minimale galvanische Differenz) | **~7× höhere Korrosionsbeständigkeit**; Kavitationstest noch offen |
 
-::right::
-
-<div class="callout-warn">
-  <strong>Wärmenachbehandlung nötig:</strong> Ohne Glühen entstehen spröde, korrosionsanfällige Phasen im Gefüge.
-</div>
-
-<div class="callout-amber">
-  <strong>Nicht nur auf Härte setzen:</strong> Zu spröde Hartstoffe brechen unter Kavitationsschlägen aus.
-</div>
-
-<div class="slide-source">Quellen: Pi et al. (2025), Xu et al. (2023), Iatan et al. (2025), Adv. Eng. Mater. (2026)</div>
+<div class="slide-source">Quellen: Pi et al. (2025, Scientific Reports), Iatan et al. (2025, Materials)</div>
 
 <!--
-- Zielkonflikt: hohe Abkühlrate steigert Härte, garantiert aber keinen Korrosions- oder Kavitationsschutz
-- Werkstoff- und Gefügebalance nötig: Härte + Zähigkeit gegen Kavitation, elektrochemische Phasenstabilität gegen Meerwasser
-- Artgleich unbehandelt (Pi et al. 2025, MAB 1600 W, 6 mm/s): Härte +15 % (278 HB), aber Korrosionsstrom +18,68 % (β-/κ-Phasen) und Duktilität < −30 %
-- Abhilfe: abgestimmte Streckenenergie (Hyatt et al. 1998) oder Wärmenachbehandlung (Xu et al. 2023: 500–675 °C Anlassen / 900 °C Lösungsglühen)
-- Alternativen: Cu38Ni (304 HV0,2, 7× Korrosionsschutz, Kavitationstest offen) oder Hastelloy C276 (352 HV0,1, −91,3 % Korrosionsstrom in 3,5 % NaCl)
-- Zu spröde Hartstoffe (WC, überdosiertes TiC): Ausbrechen („Chipping“) unter Kavitationsschlägen
+- Vergleich der beiden zentralen Studien zur Propeller-Instandsetzung:
+  - Links: Pi et al. (2025) setzen artgleiches Propeller-Pulver ein. Vorteil: chemische Verträglichkeit zum Grundwerkstoff, hohe Festigkeits- und Härtezunahme durch rasche Erstarrung.
+  - Rechts: Iatan et al. (2025) nutzen gepulstes Laser Cladding mit Cu38Ni-Pulver. Durch die gepulste Prozessführung wird die hohe Kupferreflexion überwunden und der Wärmeeintrag begrenzt; Ergebnis: bis 304 HV0,2 und rund 7-fach verbesserte Korrosionsbeständigkeit.
 -->
 
 ---
 layout: default
+section: 3. Vorteile Laserauftragsschweißen
 ---
 
-# Nachbehandlung nach dem Schweißen sichert Gefüge, Form und Lebensdauer
+# Vorteile des Laserauftragsschweißens für die Propeller-Instandsetzung
 
-<div class="process-grid">
-  <div class="process-step">
-    <div class="step-num">Schritt 1</div>
-    <h2>Wärmebehandlung</h2>
-    <p>Gezieltes Glühen (500–675 °C) baut Eigenspannungen ab und wandelt korrosionsanfällige Phasen um.</p>
+<div class="kpi-grid">
+  <div class="kpi-card">
+    <div class="kpi-value">Minimaler Verzug</div>
+    <div class="kpi-label">Lokal begrenzter Wärmeeintrag schützt dünne, hydrodynamisch sensible Blattgeometrien</div>
   </div>
-  <div class="process-step">
-    <div class="step-num">Schritt 2</div>
-    <h2>Schleifen &amp; Polieren</h2>
-    <p>Mechanische Nacharbeit stellt das exakte Blattprofil wieder her und reduziert Strömungsverluste.</p>
+  <div class="kpi-card">
+    <div class="kpi-value">Hohe Haftung</div>
+    <div class="kpi-label">Echte schmelzmetallurgische Verbindung statt rein mechanischer Beschichtung</div>
   </div>
-  <div class="process-step step-accent">
-    <div class="step-num">Schritt 3</div>
-    <h2>Prüfung &amp; Peening</h2>
-    <p>Eindringprüfung sichert Rissfreiheit. Laser-Hämmern bringt schützende Druckeigenspannungen ein.</p>
+  <div class="kpi-card">
+    <div class="kpi-value">Feines Gefüge</div>
+    <div class="kpi-label">Rasche Abkühlung steigert Härte, Festigkeit und Korrosionsschutz der Randzone</div>
   </div>
 </div>
 
-<div class="slide-source">Quellen: Xu et al. (2023), ISO 484, IACS UR W24, Li et al. (2023)</div>
-
-<!--
-- Schritt 1 Wärmebehandlung: Spannungsarmglühen nach IACS UR W24 (≤ 50 °C/h bis 200 °C), gezieltes Glühen 500–675 °C bzw. 900 °C gegen reaktive κ-Phasen (Xu et al. 2023)
-- Schritt 2 Schleifen & Polieren: Rauheit aus Laserprozess reduzieren (Guo et al.: 0,4 auf 1,34 µm), Blattprofil nach ISO 484 herstellen gegen neue Kavitationskeime
-- Schritt 3 Prüfung & Peening: zerstörungsfreie Eindringprüfung auf Risse (ISO 3452-1), optional Laser Shock Peening (Li et al. 2023) für tiefe Druckeigenspannungen
--->
-
----
-layout: default
----
-
-# Laserverfahren schließen die Lücke zwischen Lichtbogen-Volumenauftrag und Kaltbeschichtung
-
-<table>
-  <thead>
-    <tr>
-      <th>Verfahren</th>
-      <th>Bindung</th>
-      <th>Wärmeeintrag / Verzug</th>
-      <th>Typische Stärke</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>WIG / MSG (Lichtbogen)</strong></td>
-      <td>Verschmolzen</td>
-      <td>Hoch · breite Zone</td>
-      <td>In Normen etabliert</td>
-    </tr>
-    <tr>
-      <td><strong>Lichtbogen-3D-Druck (WAAM)</strong></td>
-      <td>Verschmolzen</td>
-      <td>Hoch · gröberes Korn</td>
-      <td>Großes Blattvolumen</td>
-    </tr>
-    <tr>
-      <td><strong>Kaltgas- / Flammspritzen</strong></td>
-      <td>Mechanisch (ohne Schmelze)</td>
-      <td>Sehr gering</td>
-      <td>Kein Aufschmelzen</td>
-    </tr>
-    <tr class="highlight-row">
-      <td><strong>Laserauftragschweißen</strong></td>
-      <td>Verschmolzen</td>
-      <td>Minimal · ~100 µm</td>
-      <td>Präzise Schutzschicht</td>
-    </tr>
-  </tbody>
-</table>
-
-<div class="slide-source">Quellen: Projekt Bross (Fraunhofer LBF), Moilanen (Tampere Univ.), Sun et al. (2022)</div>
-
-<!--
-- WIG / MSG: in Werftnormen etabliert, aber hoher Wärmeeintrag und starker Verzug
-- WAAM / DED-Arc (Projekt Bross, Fraunhofer LBF): hohe Abschmelzleistung für großes Volumen, Meerwasser-Wöhlerlinien vorhanden, aber gröberes Gefüge und Anisotropie
-- Kaltgas- (Cold Spray) & Flammspritzen (HVOF): kein Aufschmelzen, aber nur mechanische statt schmelzmetallurgischer Bindung
-- Laserauftragschweißen (inkl. EHLA / LMI): schmelzmetallurgisch, feinkörnig, verzugsarm – Zukunftstrend: Unterwasser-Lasercladding (Feng et al. 2018, Sun et al. 2022)
--->
-
----
-layout: image-left
-image: /images/iacs-zonen.svg
----
-
-# Die größte Hürde liegt heute nicht im Laser, sondern in Zulassung und Langzeitdaten
-
-- **Schiffsklassen-Regeln** setzen bisher auf Lichtbogenschweißen
-- Hochbelastete **Blattwurzel (Zone A)** ohne Freigabe gesperrt
-- Enge **Formtoleranzen** erfordern präzise Nacharbeit
-- <span class="key-underline">**Fehlende Daten**</span>: Umwandlung, Meerwasser-Ermüdung, Randkorrosion
-
-<div class="slide-source">Quellen: IACS UR W24 (2024), Orzolek et al. (2022), Zhang et al. (2025)</div>
-
-<!--
-- Regelwerk IACS UR W24 (Rev. 5 / Corr. 1, 2024): Blattzonen A, B und C
-- Zone A (Blattwurzel): Schweißen nur mit Sondergenehmigung und kontrolliertem Spannungsarmglühen (≤ 50 °C/h bis 200 °C)
-- Bisher E-Hand und MSG im Fokus: Laser erfordert Einzelzulassung (DIN EN ISO 15614-7, DNV-ST-B203)
-- Offene Forschungslücken: ZTU-/CCT-Diagramme für Laser-NAB (Orzolek et al. 2022), Meerwasser-Wöhlerlinien im VHCF-Bereich (Zhang et al. 2025), galvanische Randzonenkorrosion
--->
-
----
-layout: statement
----
-
-# Nachhaltige Propellerreparatur gelingt, wenn <span class="key-underline">Laserprozess</span>, <span class="key-underline">Wärmenachbehandlung</span> und <span class="key-underline">Klassenzulassung</span> zusammenpassen.
-
-<div class="anchor-grid">
-  <div class="anchor-card">1. Reparieren statt Neuguss</div>
-  <div class="anchor-card">2. Gefüge und Nachbehandlung abstimmen</div>
-  <div class="anchor-card">3. Daten und Normen schließen</div>
+<div class="callout-kit">
+  <strong>Praxisperspektive:</strong> Gezieltes Wiederaufbauen geschädigter Bereiche spart Material, Energie und Ausfallzeit gegenüber einem Neuguss. In der maritimen Instandhaltung wird Laser Cladding bereits erfolgreich für Wellen, Ventile und Motorkomponenten eingesetzt (z. B. Navalis Group).
 </div>
 
-<div class="qa-hint">Vielen Dank für eure Aufmerksamkeit · Zeit für Fragen und Diskussion</div>
+<div class="slide-source">Quellen: Pi et al. (2025), Iatan et al. (2025), Navalis Group</div>
 
 <!--
-- 1. Reparieren statt Neuguss: überadditive Schädigung stoppen, Ressourcen, Energie und Kraftstoff sparen
-- 2. Prozess und Nachbehandlung abstimmen: feinkörnige, schmelzmetallurgische Schicht mit richtiger Werkstoffbalance und Wärmebehandlung
-- 3. Daten und Normen schließen: Meerwasser-Wöhlerlinien absichern und Laser in IACS UR W24 verankern
-- Abschluss: Dank ans Publikum und Überleitung zur Fragerunde
+- Zusammenfassung der Vorteile, warum Laserauftragsschweißen bei Propeller-Schäden hilft:
+  1. Thermische Präzision: geringe WEZ (~100 µm) und minimaler Verzug im Vergleich zu konventionellem Lichtbogenschweißen.
+  2. Echte schmelzmetallurgische Anbindung, dadurch belastbar unter wechselnden Strömungs- und Druckstößen.
+  3. Durch Kornfeinung und angepasste Legierungen (z. B. Cu38Ni) steigen Härte und Korrosionsbeständigkeit.
+  4. Wirtschaftlich und nachhaltig: lokale Reparatur statt komplettem Propellertausch; für andere Marinekomponenten bereits industriell etabliert (Navalis).
 -->
 
 ---
 layout: two-cols-header
+section: 4. Fazit und Ausblick
 ---
 
-# Ausgewählte Quellen und Regelwerke
+# Fazit und Ausblick: Technisch vielversprechend, bislang aber im Laborstadium
 
 ::left::
 
-## Fachliteratur
+<div class="panel-card panel-card-navy">
 
-<ul class="source-list">
-  <li><strong>Basumatary &amp; Wood (2017):</strong> <em>Wear</em>, 376–377, 1286–1297</li>
-  <li><strong>Hyatt, Magee &amp; Betancourt (1998):</strong> <em>Metall. Mater. Trans. A</em>, 29(6)</li>
-  <li><strong>Orzolek, Semple &amp; Fisher (2022):</strong> <em>Additive Manufacturing</em>, 56, 102859</li>
-  <li><strong>Xu et al. (2023 / 2024):</strong> <em>J. Mater. Res. Technol.</em> 25(5) &amp; <em>Corros. Sci.</em> 231</li>
-  <li><strong>Iatan et al. (2025):</strong> <em>Materials</em>, 18(18), 4301</li>
-  <li><strong>Pi et al. (2025):</strong> <em>Scientific Reports</em>, PMC11992104</li>
-  <li><strong>Ramoliya, Seefeld &amp; Bohlen (2025):</strong> <em>IOP Conf. Ser. MSE</em>, 1332 (BIAS)</li>
-</ul>
+## Fazit
+
+- **Technisch machbar:** Rissfreie, schmelzmetallurgisch angebundene Reparaturschichten auf NAB-Propellern sind nachgewiesen
+- **Messbare Verbesserungen:** Kornfeinung, höhere Härte (bis 304 HV0,2) und bis zu 7× besserer Korrosionsschutz
+- **Verfahrenswahl entscheidend:** Gepulste Prozessführung und Schutzgas beherrschen Cu-Reflexion und Oxidation
+
+</div>
 
 ::right::
 
-## Praxis, Normen &amp; Ökobilanz
+<div class="panel-card panel-card-accent">
+
+## Ausblick &amp; aktueller Stand
+
+- **Noch kein Industriestandard:** Während Laser Cladding bei Wellen/Ventilen kommerziell genutzt wird, erfolgt die **Propeller-Instandsetzung bislang nur im Labor**
+- **Offene Nachweise:** Langzeit-Kavitations- und Ermüdungstests unter realen Strömungsbedingungen fehlen (bei Cu38Ni z. B. noch offen)
+- **Zulassung &amp; Transfer:** Roboterintegration für Großpropeller sowie Normen-/Klassenzulassung (IACS UR W24) erforderlich
+
+</div>
+
+<div class="slide-source">Quellen: Iatan et al. (2025), Pi et al. (2025), Navalis Group, IACS UR W24</div>
+
+<!--
+- Klares Fazit:
+  - Im Labor zeigen aktuelle Arbeiten (Pi et al. 2025, Iatan et al. 2025), dass Laserauftragsschweißen NAB-Propeller rissfrei und mit deutlich verbesserten Randzoneneigenschaften reparieren kann.
+- Ehrlicher Ausblick:
+  - Im industriellen Schiffsbetrieb wird Laser Cladding zwar bereits an Wellen, Kolben oder Ventilen eingesetzt (Navalis), für komplette NAB-Schiffspropeller ist das Verfahren aber noch nicht industriell etabliert, sondern befindet sich in Forschung und Laborerprobung.
+  - Für den Praxiseinsatz sind noch Langzeit-Kavitationstests, Großbauteil-Automatisierung und die Freigabe durch Klassifikationsgesellschaften (IACS) nötig.
+-->
+
+---
+layout: default
+section: Quellen
+---
+
+# Quellen
 
 <ul class="source-list">
-  <li><strong>Hemmann, Winkel &amp; Jasnau (2008):</strong> <em>Kupfer</em>, Heft 10/2008 (MMG / SLV)</li>
-  <li><strong>Zhang et al. (2025):</strong> <em>Acta Metall. Sin.</em>, 38(4), 570–586</li>
-  <li><strong>Li et al. (2023):</strong> <em>Materials</em>, 16(14), 5096 (Laser Shock Peening)</li>
-  <li><strong>Sun et al. (2022):</strong> <em>Chin. J. Mech. Eng.</em>, 35 &amp; <em>Adv. Eng. Mater.</em> (2026)</li>
-  <li><strong>Regelwerke:</strong> IACS UR W24 (2024), ISO 484-1/-2, ISO 15614-7, DNV-ST-B203</li>
-  <li><strong>Praxis &amp; LCA:</strong> DKI i006, Projekt Bross (LBF), MMG Waren, SINTEF-LCA</li>
-  <li><strong>Benchmarks:</strong> Moilanen (Tampere Univ.), Fraunhofer ILT (EHLA)</li>
+  <li>
+    <strong>Pi, Z., Du, K., Chen, X., Zheng, Z., &amp; Wang, C. (2025):</strong> <em>Laser cladding remanufacturing of propeller ZCuAl8Mn13Fe3Ni2 alloy.</em> Scientific Reports.<br />
+    <a href="https://www.nature.com/articles/s41598-025-96674-4">https://www.nature.com/articles/s41598-025-96674-4</a>
+  </li>
+  <li>
+    <strong>Iatan, G. C., Cuculea, D. C., Ardelean, G., Stanciu, E. M., &amp; Pascu, A. (2025):</strong> <em>Optimization of Pulsed Laser Cladding for Reconditioning of Ni–Al–Bronze (NAB) Marine Propeller.</em> Materials, 18(18), 4301.<br />
+    <a href="https://www.mdpi.com/1996-1944/18/18/4301">https://www.mdpi.com/1996-1944/18/18/4301</a>
+  </li>
+  <li>
+    <strong>Chalmers Open Digital Repository (ODR):</strong> Forschungsdokument zum Themenfeld Laser Cladding / Marine Propellers.<br />
+    <a href="https://odr.chalmers.se/server/api/core/bitstreams/41ceb97e-3933-4e3a-8277-f0de2453f3ed/content">https://odr.chalmers.se/server/api/core/bitstreams/41ceb97e-3933-4e3a-8277-f0de2453f3ed/content</a>
+  </li>
+  <li>
+    <strong>Navalis Group:</strong> <em>Laser Cladding – Maritime Surface Restoration &amp; Ship Repair Services.</em><br />
+    <a href="https://www.navalis.eu.com/services/laser-cladding">https://www.navalis.eu.com/services/laser-cladding</a>
+  </li>
+  <li>
+    <strong>Grundlagen (NAB &amp; Kavitation):</strong> Basumatary &amp; Wood (2017), <em>Wear</em> 376–377 (<a href="https://doi.org/10.1016/j.wear.2017.01.047">DOI: 10.1016/j.wear.2017.01.047</a>) · IACS UR W24 (<a href="https://iacs.org.uk/resolutions/unified-requirements/ur-w/">iacs.org.uk</a>) · DKI Informationsdruck i006 · Hemmann et al. (2008), <em>Kupfer</em> 10/2008
+  </li>
 </ul>
 
 <!--
-- Referenzfolie für Rückfragen zur verwendeten Fachliteratur, zu Normen und zu Praxisberichten
+- Übersicht der verwendeten und direkt aufrufbaren Quellen für Rückfragen.
 -->
