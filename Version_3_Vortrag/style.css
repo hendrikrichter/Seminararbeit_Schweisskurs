@@ -1,0 +1,126 @@
+:root {
+  --kit-green: #009682;
+  --kit-green-dark: #005a50;
+  --kit-green-soft: #e6f4f1;
+  --kit-green-tint: #f2faf8;
+  --kit-blue-dark: #002d4c;
+  --kit-bg: #ffffff;
+  --kit-surface: #f3f6f8;
+  --kit-surface-alt: #dae1e6;
+  --kit-border: #c9d5de;
+  --kit-accent-blue: #23a1e0;
+  --kit-steel-blue: #0c537e;
+  --kit-lime: #8cb63c;
+  --kit-red: #c82829;
+  --kit-red-soft: #fff6f6;
+  --kit-red-border: #eec2c2;
+  --kit-text-muted: #354b5c;
+}
+
+.slidev-layout {
+  background-color: var(--kit-bg);
+  color: var(--kit-blue-dark);
+  font-family: 'IBM Plex Sans', 'Segoe UI', Arial, sans-serif;
+  font-size: 14px;
+  padding: 0 !important;
+  font-feature-settings: 'tnum' 1, 'cv05' 1;
+}
+
+.slidev-layout h1,
+.slidev-layout h2,
+.slidev-layout h3,
+.slidev-layout.cover h1 {
+  color: var(--kit-blue-dark);
+  font-family: 'IBM Plex Sans', 'Segoe UI', Arial, sans-serif;
+  letter-spacing: -0.018em;
+  margin: 0;
+  margin-left: 0;
+  font-size: inherit;
+  line-height: 1.22;
+}
+
+.slidev-layout h1 + p {
+  margin-top: 0;
+  margin-bottom: 0;
+  opacity: 1;
+}
+
+.slidev-layout p {
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 1.42;
+}
+
+.slidev-layout ul {
+  list-style: disc;
+}
+
+.slidev-layout li {
+  line-height: 1.42;
+  margin-left: 0;
+  padding-left: 0.15em;
+}
+
+.slidev-layout td,
+.slidev-layout th {
+  padding: 0.65rem 0.85rem;
+}
+
+.mono {
+  font-family: 'IBM Plex Mono', Consolas, monospace;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.kit-card {
+  background-color: var(--kit-surface);
+  border: 1px solid var(--kit-border);
+  border-radius: 10px;
+}
+
+.kit-card-white {
+  background-color: var(--kit-bg);
+  border: 1px solid var(--kit-border);
+  border-radius: 10px;
+}
+
+.kit-card-accent {
+  background-color: var(--kit-surface);
+  border: 1px solid var(--kit-border);
+  border-top: 3.5px solid var(--kit-green);
+  border-radius: 10px;
+}
+
+.kit-card-danger {
+  background-color: var(--kit-red-soft);
+  border: 1px solid var(--kit-red-border);
+  border-top: 3.5px solid var(--kit-red);
+  border-radius: 10px;
+}
+
+.kit-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.slidev-vclick-target {
+  transition: opacity 250ms ease, transform 250ms ease;
+}
+
+/* Verhindert, dass die geschlossene Slidev-Goto-Liste in Slidev 51.x in die Folie ragt */
+#slidev-goto-dialog.-top-20 {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#slidev-goto-dialog.-top-20 .autocomplete-list {
+  display: none;
+}
